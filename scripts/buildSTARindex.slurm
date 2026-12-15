@@ -19,8 +19,6 @@ cd /nfs/turbo/umms-scjp-pank/reference/
 
 module load singularity/3.11.5
 
-#singularity exec /scratch/scjp_root/scjp99/vthihong/singularity-cache/porchard-default-star-2.7.10a.img STAR --runMode genomeGenerate --genomeDir star_index_oh100 --genomeFastaFiles /nfs/turbo/umms-scjp-pank/reference/references_Homo_sapiens_assembly38_noALT_noHLA_noDecoy.fasta --sjdbGTFfile /nfs/turbo/umms-scjp-pank/reference/gencode.v39.annotation.gtf --sjdbOverhang 100 --runThreadN 10
-
 singularity exec /scratch/scjp_root/scjp99/vthihong/singularity-cache/star_2.7.10a.sif STAR --runMode genomeGenerate --genomeDir gencodev50_star_index_oh100 --sjdbGTFfile /nfs/turbo/umms-scjp-pank/reference/gencode.v50.annotation.gtf --genomeFastaFiles /nfs/turbo/umms-scjp-pank/reference/GRCh38.primary_assembly.genome.fa --sjdbOverhang 100 --runThreadN 10
 
 #choose overhang = 100 because for single cell data, I have various read length. Author recommended using default overhang https://github.com/alexdobin/STAR/issues/931
